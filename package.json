@@ -1,0 +1,15 @@
+{
+  "name": "pesosypesos",
+  "version": "1.0.0",
+  "description": "Pesos & Pesos - Diario financiero argentino",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
